@@ -1,4 +1,4 @@
-# BD-Zen AI
+# .BD-Zen AI.
 
 A modern, fast, and polite AI Assistant designed for Bangladesh with native support for Bengali (বাংলা), English, and Banglish.
 ### 🤖 AI & Innovation
